@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SMS Spam Detector</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+    <h2>💬 SMS Spam Detector</h2>
+    <p class="subtitle">Analyze yourpp messages .</p>
+    
+    <textarea id="messageInput" placeholder="Type or paste your SMS text here..."></textarea>
+    <button id="checkBtn">Analyze Message</button>
+
+    <div id="result" class="result-box"></div>
+</div>
+
+<!-- Modal Popup -->
+<div id="resultModal" class="modal-overlay">
+    <div class="modal-content">
+        <span id="modalIcon" class="modal-icon"></span>
+        <h2 id="modalTitle" class="modal-title"></h2>
+        <p id="modalMessage" class="modal-message"></p>
+        <p id="modalConfidence" class="modal-confidence"></p>
+        <button id="modalCloseBtn" class="modal-close-btn">OK</button>
+    </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
